@@ -1,0 +1,2 @@
+# amogha
+college website
