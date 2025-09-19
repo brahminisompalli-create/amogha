@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMOGHA 2K25</title>
+  <style>
+    /* Blurred background image */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("C:\Users\brahm\Downloads\background_image.jpeg");
+      background-size: cover;
+      background-position: center;
+      filter: blur(8px);
+      z-index: -1;
+      opacity: 0.6;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: white;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e1e1e;
+      padding: 10px 20px;
+      border-bottom: 2px solid #333;
+    }
+
+    .left-section {
+      display: flex;
+      align-items: center;
+    }
+
+    .left-section img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-text h1 {
+      margin: 0;
+      font-size: 20px;
+      color: yellow;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo-text p {
+      margin: 0;
+      font-size: 12px;
+      color: #ccc;
+    }
+
+    .center-section {
+      display: flex;
+      gap: 15px;
+    }
+
+    .center-section a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .center-section a:hover {
+      color: yellow;
+    }
+
+    .right-section button {
+      background-color: yellow;
+      border: none;
+      border-radius: 50%;
+      padding: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .right-section img {
+      height: 20px;
+      width: 20px;
+      filter: invert(0%);
+    }
+
+    /* Light mode toggle */
+    .light-mode {
+      background-color: #f5f5f5;
+      color: #222;
+    }
+
+    .light-mode nav {
+      background-color: #ffffff;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .light-mode .center-section a {
+      color: #222;
+    }
+
+    .light-mode .center-section a:hover {
+      color: orange;
+    }
+
+    .light-mode .logo-text p {
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .center-section {
+        flex-wrap: wrap;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <nav>
+      <!-- Left: Logo + Text -->
+      <div class="left-section">
+        <img src="C:\Users\brahm\OneDrive\ドキュメント\amoghalogo.jpg" alt="Logo" />
+        <div class="logo-text">
+          <h1>AMOGHA 2K25</h1>
+          <p>WEB-A-THON | AI & ML - BS</p>
+        </div>
+      </div>
+
+      <!-- Center: Navigation Links -->
+      <div class="center-section">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Schedule</a>
+        <a href="#">Resources</a>
+        <a href="#">Prizes</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <!-- Right: Moon Icon Button -->
+      <div class="right-section">
+        <button onclick="toggleDarkMode()">
+          <img src="C:\Users\brahm\Downloads\moon.png" alt="Moon Icon" />
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('light-mode');
+    }
+  </script>
+</body>
+</html>
